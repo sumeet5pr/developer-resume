@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sumeet Patil | Resume</title>
+  <style>
+    :root {
+      --primary: #4F46E5;
+      --primary-dark: #3730A3;
+      --text-main: #111827;
+      --text-muted: #4B5563;
+      --bg-subtle: #F9FAFB;
+      --border: #E5E7EB;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text-main);
+      background-color: #F3F4F6;
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+
+    .resume-container {
+      max-width: 850px;
+      margin: 0 auto;
+      background: #FFFFFF;
+      padding: 50px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+      border: 1px solid var(--border);
+    }
+
+    /* Header styling */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      border-bottom: 2px solid var(--bg-subtle);
+      padding-bottom: 24px;
+      margin-bottom: 30px;
+    }
+
+    .hero-title h1 {
+      font-size: 34px;
+      font-weight: 800;
+      letter-spacing: -0.75px;
+      color: #111827;
+      line-height: 1.1;
+    }
+
+    .hero-title p {
+      font-size: 16px;
+      color: var(--primary);
+      font-weight: 600;
+      margin-top: 6px;
+    }
+
+    .contact-links {
+      text-align: right;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .contact-links p {
+      margin-bottom: 4px;
+    }
+
+    .contact-links a {
+      color: var(--text-main);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-links a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    /* Core Section Layout */
+    section {
+      margin-bottom: 32px;
+    }
+
+    section h2 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #6B7280;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+
+    .summary-text {
+      font-size: 15px;
+      color: var(--text-muted);
+      text-align: justify;
+    }
+
+    /* Technical Grid Layout */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .skill-category {
+      background: var(--bg-subtle);
+      padding: 12px 16px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    .skill-category strong {
+      font-size: 13px;
+      text-transform: uppercase;
+      color: #374151;
+      display: block;
+      margin-bottom: 4px;
+      letter-spacing: 0.5px;
+    }
+
+    .skill-category p {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    /* Items layout (Projects / Education / Certificates) */
+    .item-wrapper {
+      margin-bottom: 22px;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      font-size: 16px;
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .item-subtitle {
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      color: var(--primary);
+      margin: 2px 0 6px 0;
+      font-weight: 600;
+    }
+
+    .tech-pill {
+      font-size: 12px;
+      background: #EEF2F6;
+      color: #334155;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-weight: 500;
+    }
+
+    .item-body {
+      font-size: 14px;
+      color: var(--text-muted);
+      padding-left: 18px;
+    }
+
+    .item-body li {
+      margin-bottom: 5px;
+      text-align: justify;
+    }
+
+    .cert-item, .achievement-item {
+      font-size: 14px;
+      margin-bottom: 8px;
+      color: var(--text-muted);
+    }
+    
+    .cert-item strong, .achievement-item strong {
+      color: #111827;
+    }
+
+    .btn-group {
+      margin-top: 14px;
+    }
+
+    .git-btn {
+      display: inline-flex;
+      align-items: center;
+      background: #111827;
+      color: #FFF;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 6px;
+      transition: background 0.2s;
+    }
+
+    .git-btn:hover {
+      background: #1F2937;
+    }
+
+    @media (max-width: 640px) {
+      header { flex-direction: column; gap: 16px; }
+      .contact-links { text-align: left; }
+      .item-header, .item-subtitle { flex-direction: column; gap: 2px; }
+      .resume-container { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="resume-container">
+    
+    <header>
+      <div class="hero-title">
+        <h1>Sumeet Patil</h1>
+        <p>Aspiring Software Development Engineer</p>
+        <div class="btn-group">
+          <a href="https://github.com/sumeet5pr" target="_blank" class="git-btn">
+            <svg style="width:16px; height:16px; margin-right:8px; fill:currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            github.com/sumeet5pr
+          </a>
+        </div>
+      </div>
+      <div class="contact-links">
+        <p>Bidar, Karnataka, India</p>
+        <p>+91 72047 23120</p>
+        <p><a href="mailto:sumeetpatilicb@gmail.com">sumeetpatilicb@gmail.com</a></p>
+        <p><a href="https://linkedin.com/in/sumeet-patil-dev" target="_blank">linkedin.com/in/sumeet-patil-dev</a></p>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p class="summary-text">
+        Computer Science undergraduate (Cybersecurity) at VTU with hands-on experience building enterprise-grade full-stack applications using Java, Spring Boot, and React. Designed multi-role workflow systems with JWT-based authentication, RBAC, RESTful APIs, and Docker deployment. Strong foundation in OOP, system design, and clean backend architecture. Seeking Software Development / Backend Engineer roles.
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <strong>Languages</strong>
+          <p>Java 17, JavaScript (ES6+), Kotlin, SQL, HTML/CSS</p>
+        </div>
+        <div class="skill-category">
+          <strong>Backend</strong>
+          <p>Spring Boot 3, Spring Security, Spring Data JPA, Hibernate, Node.js, Express.js, REST APIs</p>
+        </div>
+        <div class="skill-category">
+          <strong>Frontend</strong>
+          <p>React.js, Jetpack Compose, Axios, React Router, Tailwind CSS</p>
+        </div>
+        <div class="skill-category">
+          <strong>Database</strong>
+          <p>MySQL, PostgreSQL, MongoDB</p>
+        </div>
+        <div class="skill-category">
+          <strong>DevOps & Tools</strong>
+          <p>Docker, Git, GitHub Actions (CI/CD), Postman, Swagger/OpenAPI, Maven</p>
+        </div>
+        <div class="skill-category">
+          <strong>Core Concepts</strong>
+          <p>OOP, MVC, SOLID, RBAC, JWT Auth, Microservices basics, DSA, Agile/Scrum</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      
+      <div class="item-wrapper">
+        <div class="item-header">
+          <span>Smart Asset & Inventory Management System</span>
+          <span class="tech-pill">Java 17 · Spring Boot 3 · MySQL · React</span>
+        </div>
+        <div class="item-subtitle">
+          <span>Enterprise Workflow System</span>
+          <span>Docker · JUnit</span>
+        </div>
+        <ul class="item-body">
+          <li>Architected a multi-role enterprise workflow system (Admin / Manager / Staff) with Spring Security RBAC and stateless JWT authentication, reducing unauthorized access vectors.</li>
+          <li>Implemented end-to-end asset lifecycle (request → approval → allocation → return) with transactional consistency using Spring Data JPA and optimistic locking.</li>
+          <li>Developed 15+ RESTful APIs with pagination, filtering, global exception handling, and Swagger/OpenAPI documentation for clean API contracts.</li>
+          <li>Containerized application using Docker Compose (backend + React frontend + MySQL) and added GitHub Actions CI/CD pipeline running JUnit tests on every push.</li>
+          <li>Designed normalized relational schema with audit log table tracking all state changes — user, timestamp, action — demonstrating production-level traceability.</li>
+        </ul>
+      </div>
+
+      <div class="item-wrapper">
+        <div class="item-header">
+          <span>SkillBridge — Full-Stack Service Marketplace</span>
+          <span class="tech-pill">Node.js · Express · MongoDB · React</span>
+        </div>
+        <div class="item-subtitle">
+          <span>Service Platform Architecture</span>
+          <span>JWT · Bcrypt</span>
+        </div>
+        <ul class="item-body">
+          <li>Built a full-stack marketplace platform with multi-role access (Buyer / Seller / Admin) using JWT authentication and bcrypt password hashing.</li>
+          <li>Engineered complete gig and order lifecycle APIs (create, track, complete, dispute) with modular MVC architecture — controllers, middleware, protected routes.</li>
+          <li>Integrated React frontend with dynamic routing, Axios interceptors, and token-based session management for seamless UX across user roles.</li>
+        </ul>
+      </div>
+
+      <div class="item-wrapper">
+        <div class="item-header">
+          <span>SentinalX — Android Security App</span>
+          <span class="tech-pill">Kotlin · Jetpack Compose · Coroutines</span>
+        </div>
+        <div class="item-subtitle">
+          <span>Threat Detection Architecture</span>
+          <span>Mobile Security</span>
+        </div>
+        <ul class="item-body">
+          <li>Developed an Android security app using Digital Twin simulation to detect phishing URLs and malicious domains in real time with HTTPS validation and WebView sandbox.</li>
+          <li>Architected coroutine-based modular processing pipeline; validated against 100+ URLs with 94% detection accuracy across known phishing pattern databases.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="item-wrapper">
+        <div class="item-header">
+          <span>Guru Nanak Dev Engineering College, Bidar</span>
+          <span>Expected 2027</span>
+        </div>
+        <div class="item-subtitle">
+          <span>B.E. Computer Science Engineering (IOT & Cybersecurity including Blockchain)</span>
+          <span>CGPA: 8.35+</span>
+        </div>
+        <p style="font-size: 14px; color: var(--text-muted); margin-top: 2px;">Visvesvaraya Technological University (VTU)</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Certifications</h2>
+      <div class="cert-item">
+        <strong>Full-Stack Java Development</strong> — JavaScript React, MySQL, REST APIs | <em>Zenexis Pvt. Ltd (Oct 2025)</em>
+      </div>
+      <div class="cert-item">
+        <strong>DevOps Training</strong> — Docker, CI/CD, Git, Linux | <em>CyberDefentech (Apr 2026)</em>
+      </div>
+      <div class="cert-item">
+        <strong>Cloud Security & Infrastructure Training</strong> — AWS Basics, Secure Architecture | <em>CyberDefentech (Apr 2026)</em>
+      </div>
+    </section>
+
+    <section>
+      <h2>Achievements</h2>
+      <div class="achievement-item">
+        Consistently ranked in the <strong>Top 50</strong> in 3rd and 4th semesters at VTU — demonstrating strong academic performance in a competitive engineering program.
+      </div>
+      <div class="achievement-item">
+        Presented a research paper titled <strong>“Digital Twin Profile”</strong> at ICETCAI 2026 International Conference on Emerging Technologies in Computing, AI & Cybersecurity.
+      </div>
+    </section>
+
+  </div>
+
+</body>
+</html>
